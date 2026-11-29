@@ -1,0 +1,6 @@
+name: beautiful-prose
+version: 1.0.0
+description: Concise prose with bold keywords and key phrases for skimming.
+targets:
+  - codex
+  - claude
