@@ -1,6 +1,6 @@
 name: beautiful-prose
-version: 1.0.0
-description: Concise prose with bold keywords and key phrases for skimming.
+version: 2.0.0
+description: Three independent prose options for skimming, resuming after an interruption, and replying by identifier.
 targets:
   - codex
   - claude
