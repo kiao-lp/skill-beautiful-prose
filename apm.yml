@@ -1,5 +1,5 @@
 name: beautiful-prose
-version: 2.0.0
+version: 3.0.0
 description: Three independent prose options for skimming, resuming after an interruption, and replying by identifier.
 targets:
   - codex
