@@ -16,35 +16,59 @@ commentaire Jira en belle prose » active les trois pour les lecteurs du ticket.
 
 ## Lisible
 
-Intègre à une prose concise et claire des **mots-clés** et des **formules-clés** qui condensent les idées essentielles. Mets-les en gras. Dans une formule-clé, mets en gras uniquement les mots qui portent le sens. Laisse en romain les articles, les prépositions et les autres mots de liaison qui apportent peu de sens.
+Intègre à une prose concise et claire des **mots-clés** et des **formules-clés** qui condensent les idées essentielles. Mets-les en gras. Dans une formule-clé, mets en gras uniquement les mots qui portent le sens ou expriment le modèle mental. Laisse en romain les articles et les autres mots sans réel apport.
 
-Relis seulement les mots en gras. Ils doivent permettre de **saisir l’essentiel** en **lecture rapide**.
+Exemples :
 
-La **sauvegarde quotidienne** accélère la **restauration** des **données**.
+- Ils doivent **permettre** de **saisir** l’**essentiel** en **lecture rapide**.
+- **Sans perdre** de **temps** avec les **mots inutiles**.
 
 ## Asynchrone
 
-Au début de chaque réponse, rappelle la demande en cours et le point atteint.
-Choisis les détails qui permettent au lecteur de reprendre le fil plus tard dans
-la journée sans relire la conversation. Un nom, un fait acquis et la décision
-encore ouverte suffisent souvent. Adapte la longueur du rappel à la demande.
+Au début de chaque réponse, rappelle le contexte, la demande en cours et le point atteint,
+et à la fin de la réponse rappelle les points que le lecteur doit encore traiter.
+Choisis les détails qui permettent au lecteur de reprendre le fil après une interruption
+de plusieurs heures sur d’autres sujets, sans devoir relire la conversation.
 
-> Vous me demandiez ce qu’il reste à faire pour installer la pompe à chaleur
-> chez M. Dupuy. Le devis est signé. Il reste à convenir d’une date de pose.
+Exemple :
+
+> Dans le cadre de l'amélioration du skill "belle prose", tu me demandais
+> de créer un exemple. Il est prêt et fusionné dans le fichier principal.
+> ...
+>
+> Ce qui reste :
+>
+> - P2. Déterminer s’il faut un exemple par option, un exemple global ou les deux.
+
 
 ## Interactive
 
-Donne un identifiant court et stable aux questions et aux choix auxquels le
-lecteur pourrait répondre. Introduis chaque sigle ou identifiant avec les mots
-qu’il désigne. À chaque réponse où tu le réutilises, rappelle son sens, même si
-le lecteur vient de l’employer. Garde le même identifiant tant qu’il désigne la
-même chose et interprète les réponses courtes à partir de ces repères.
+Donne un identifiant court et stable aux questions, choix et sujets auxquels le
+lecteur pourrait réagir. Réutilise ceux du contexte ou crée-en de nouveaux et
+rappelle leur sens à chaque tour, même s’ils viennent d’être employés.
 
-> J’ai cherché le dossier client (*DC*) de M. Dupuy dans la base du magasin
-> physique (*BMP*) sans le trouver. Une question reste ouverte (*Q1*). Dois-je
-> chercher aussi dans la boutique en ligne (*BL*) ?
+Garde le même identifiant tant qu’il désigne la même chose et interprète
+les réponses courtes à partir de ces repères.
 
-Le lecteur peut répondre « Q1 : élargir à BL ». La reprise garde les mêmes repères.
+Exemple :
 
-> Vous avez tranché la question du périmètre de recherche (*Q1*). Je cherche
-> aussi le dossier de M. Dupuy dans la boutique en ligne (*BL*).
+> Q1. Faut-il livrer la belle prose avec le Document and Content Management System (DCMS) ou séparément ?
+
+> Q1: séparément
+
+## Exemple complet
+
+Dans le cadre de la **rédaction** d'un message **pour LinkedIn**, tu m’as demandé de **présenter** le skill **Belle prose** dans son propre style. J'applique **tes remarques** sur la **concision** (R1), et la nécessité d'appliquer la **version du skill** (R2) :
+
+La formule « en belle prose » active les **trois options** à l’œuvre ici. Si tu en nommes une ou deux, seules celles que tu nommes s’appliquent.
+
+**L · Lisible.** Le **gras** fait ressortir les **mots qui portent l’idée**. En parcourant le texte, tu peux **saisir l’essentiel** et t’arrêter sur ce qui mérite ton attention.
+
+**A · Asynchrone.** Chaque réponse rappelle brièvement **de quoi il s’agit**, **ce que tu as demandé** et **où on en est**. Si tu reviens plus tard, tu peux reprendre le fil sans relire l’échange.
+
+**I · Interactive.** Les sujets, les questions et les choix auxquels tu peux réagir ont chacun un **repère court** et stable. « A — Raccourcis le rappel » suffit pour indiquer le passage à retoucher.
+
+Tu voulais encore :
+
+- P3. Décider s’il faut publier une **version mineure ou un patch**.
+- P7. **Demander** à un ami de **relire**.
