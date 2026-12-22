@@ -1,6 +1,6 @@
 name: beautiful-prose
 version: 3.0.0
-description: Three independent prose options for skimming, resuming after an interruption, and replying by identifier.
+description: Four independent prose options for skimming, resuming after an interruption, replying by identifier, and making logical connections explicit.
 targets:
   - codex
   - claude

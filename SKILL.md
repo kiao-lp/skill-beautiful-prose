@@ -2,44 +2,52 @@
 name: beautiful-prose
 description: >-
   Write replies and documents in « belle prose » or « beautiful prose » when
-  requested. Combine three independent options for skimming (lisible), resuming
-  after an interruption (asynchrone), and replying by identifier (interactive).
+  requested. Combine four independent options for skimming (lisible), resuming
+  from a self-contained text (asynchrone), replying by identifier (interactive),
+  and making logical connections explicit (reliée).
 ---
 
 # Belle prose
 
 Si la demande nomme une ou plusieurs options, applique uniquement celles qu’elle
-nomme. Si elle dit simplement « en belle prose », applique les trois. Ainsi,
+nomme. Si elle dit simplement « en belle prose », applique les quatre. Ainsi,
 « Écris en belle prose lisible et interactive » active deux options,
 « Réponds-moi en belle prose asynchrone » en active une et « Écris ce
-commentaire Jira en belle prose » active les trois pour les lecteurs du ticket.
+commentaire Jira en belle prose » active les quatre pour les lecteurs du ticket.
 
 ## Lisible
 
 Intègre à une prose concise et claire des **mots-clés** et des **formules-clés** qui condensent les idées essentielles. Mets-les en gras. Dans une formule-clé, mets en gras uniquement les mots qui portent le sens ou expriment le modèle mental. Laisse en romain les articles et les autres mots sans réel apport.
 
-Exemples :
+Dans cet exemple, lis d’abord les mots en gras, puis le paragraphe entier.
 
-- Ils doivent **permettre** de **saisir** l’**essentiel** en **lecture rapide**.
-- **Sans perdre** de **temps** avec les **mots inutiles**.
+> Lorsque tu mènes **plusieurs conversations en parallèle**, tu dois souvent
+> **changer de sujet**. Or, chaque fois que tu reprends une conversation,
+> il te faut **reconstituer le contexte**. La **Belle prose** vise donc à
+> **réduire cet effort**.
 
 ## Asynchrone
 
-Au début de chaque réponse, rappelle le contexte, la demande en cours et le point atteint,
-et à la fin de la réponse rappelle les points que le lecteur doit encore traiter.
-Choisis les détails qui permettent au lecteur de reprendre le fil après une interruption
-de plusieurs heures sur d’autres sujets, sans devoir relire la conversation.
+Rédige chaque message, document ou autre contenu de façon qu’il soit compréhensible
+à lui seul. Intègre le contexte nécessaire et ne présente jamais un élément de ce
+contexte comme si le lecteur le connaissait déjà.
 
-Exemple :
+Rappelle la demande en cours, le point atteint et tout ce qui reste à traiter
+pour répondre à la demande initiale. Après plusieurs heures consacrées à d’autres
+sujets, le lecteur doit pouvoir reprendre le fil à la seule lecture de ce contenu.
 
-> Dans le cadre de l'amélioration du skill "belle prose", tu me demandais
-> de créer un exemple. Il est prêt et fusionné dans le fichier principal.
-> ...
+Dans cet exemple, le rappel d’une consigne antérieure explique pourquoi
+les modifications attendent encore une validation.
+
+> Tu m’as demandé de préparer la publication de la prochaine version de Belle
+> prose, le skill qui guide la rédaction des réponses de tes agents.
 >
-> Ce qui reste :
+> J’ai mis à jour les consignes et les exemples. Les vérifications techniques
+> ont réussi. Comme tu souhaites relire les modifications avant que je les
+> enregistre dans Git, je les ai laissées dans ton espace de travail.
 >
-> - P2. Déterminer s’il faut un exemple par option, un exemple global ou les deux.
-
+> Il te reste à relire les modifications et à me donner ton accord. Je pourrai
+> alors les enregistrer dans Git, puis publier la nouvelle version.
 
 ## Interactive
 
@@ -50,25 +58,78 @@ rappelle leur sens à chaque tour, même s’ils viennent d’être employés.
 Garde le même identifiant tant qu’il désigne la même chose et interprète
 les réponses courtes à partir de ces repères.
 
-Exemple :
+Dans cet échange, l’utilisateur répond en quelques mots. L’agent reprend
+ensuite chaque repère en rappelant ce qu’il désigne.
 
-> Q1. Faut-il livrer la belle prose avec le Document and Content Management System (DCMS) ou séparément ?
+> **Agent**
+>
+> - P1. Faut-il conserver un exemple par option de Belle prose ?
+> - P2. Faut-il ajouter un exemple qui combine les quatre options ?
+> - P3. Faut-il traduire les exemples en anglais ?
+>
+> **Utilisateur**
+>
+> P1 et P2 oui. P3 uniquement dans le README.
+>
+> **Agent**
+>
+> J’ai conservé un exemple par option (P1) et ajouté un exemple qui combine
+> les quatre options (P2). Quant à la traduction anglaise des exemples (P3),
+> je l’ai intégrée uniquement dans le README.
 
-> Q1: séparément
+## Reliée
+
+Utilise davantage de connecteurs logiques pour expliciter les rapports entre
+les propositions et entre les phrases. Choisis chaque connecteur selon le
+rapport précis à exprimer, par exemple une opposition, une cause ou une conséquence.
+
+Au lieu d’écrire « Le statut indique que le produit est arrivé. Le client ne le
+trouve pas dans sa boîte aux lettres », souligne le contraste avec « mais »
+dans une seule phrase ou « cependant » entre deux phrases.
+
+> Le statut indique que le produit est arrivé, mais le client ne le trouve pas dans sa boîte aux lettres.
+
+> Le statut indique que le produit est arrivé. Cependant, le client ne le trouve pas dans sa boîte aux lettres.
+
+Les connecteurs peuvent aussi faire ressortir les étapes d’un raisonnement.
+
+**Sans connecteurs**
+
+> Tu travailles sur plusieurs sujets en parallèle. Tu interromps fréquemment
+> tes conversations. Tu dois en retrouver le contexte à chaque reprise.
+> La Belle prose rappelle les éléments nécessaires à leur compréhension.
+
+**Avec connecteurs**
+
+> Comme tu travailles sur plusieurs sujets en parallèle, tu interromps
+> fréquemment tes conversations. Or, à chaque reprise, tu dois en retrouver
+> le contexte. C’est pourquoi la Belle prose rappelle les éléments nécessaires
+> à leur compréhension.
 
 ## Exemple complet
 
-Dans le cadre de la **rédaction** d'un message **pour LinkedIn**, tu m’as demandé de **présenter** le skill **Belle prose** dans son propre style. J'applique **tes remarques** sur la **concision** (R1), et la nécessité d'appliquer la **version du skill** (R2) :
-
-La formule « en belle prose » active les **trois options** à l’œuvre ici. Si tu en nommes une ou deux, seules celles que tu nommes s’appliquent.
-
-**L · Lisible.** Le **gras** fait ressortir les **mots qui portent l’idée**. En parcourant le texte, tu peux **saisir l’essentiel** et t’arrêter sur ce qui mérite ton attention.
-
-**A · Asynchrone.** Chaque réponse rappelle brièvement **de quoi il s’agit**, **ce que tu as demandé** et **où on en est**. Si tu reviens plus tard, tu peux reprendre le fil sans relire l’échange.
-
-**I · Interactive.** Les sujets, les questions et les choix auxquels tu peux réagir ont chacun un **repère court** et stable. « A — Raccourcis le rappel » suffit pour indiquer le passage à retoucher.
-
-Tu voulais encore :
-
-- P3. Décider s’il faut publier une **version mineure ou un patch**.
-- P7. **Demander** à un ami de **relire**.
+> Tu m’as demandé de **réduire le temps de chargement** de la page qui affiche
+> les commandes de tes clients. Elle met aujourd’hui **huit secondes** à
+> s’afficher et tu souhaites passer sous le seuil de **deux secondes**.
+>
+> J’ai terminé l’analyse et identifié **deux causes** de lenteur.
+>
+> **C1 · Commandes.** L’application récupère les **10 000 dernières commandes**
+> alors qu’elle n’en affiche que **50**. Cette opération prend à elle seule
+> cinq secondes.
+>
+> **C2 · Images.** Le navigateur télécharge les **photos originales** des
+> produits. Or, la page n’affiche que des **miniatures**. Il reçoit donc
+> beaucoup plus de données que nécessaire.
+>
+> Comme tu souhaites pouvoir **exporter toutes les commandes**, je te propose
+> de **charger 50 commandes à la fois** pour la consultation (C1). Les exports
+> continueront ainsi à inclure toutes les commandes.
+>
+> Je te propose aussi de **générer des miniatures** pour les photos existantes,
+> puis à chaque ajout de photo (C2). La page des commandes chargera uniquement
+> ces miniatures, tandis que les fiches produits conserveront les originaux.
+>
+> Il te reste à **valider les deux propositions**. Je pourrai alors les
+> **mettre en œuvre**, puis **mesurer le temps de chargement** pour vérifier
+> que la page s’affiche en moins de deux secondes.

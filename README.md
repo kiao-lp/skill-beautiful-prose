@@ -10,22 +10,21 @@ Beautiful Prose helps you keep up with **many agent conversations at once**. You
 
 ## Example
 
-In this exchange from [SKILL.md](SKILL.md), the agent is drafting a LinkedIn post.
+Here’s how an agent might introduce [Beautiful Prose](SKILL.md) in its own style.
 
-> You asked for a **LinkedIn post** introducing Beautiful Prose in its own style. I’ve kept it **concise** (R1) and used the **current version of the skill** (R2), as you requested.
+> You asked how **Beautiful Prose** can help you follow several conversations at once. Here’s how it works and what you can try in your next reply.
 >
-> Asking me to write “in beautiful prose” or “en belle prose” turns on **all three options**. You can also ask for just the ones you want.
+> Asking me to write “in beautiful prose” or “en belle prose” turns on **all four options**. You can also ask for just the ones you want.
 >
 > **L · Readable**. **Bold text** draws your eye to the words that carry the idea. Skim them to find the passage worth reading in full.
 >
-> **A · Asynchronous**. Each reply briefly recalls **what we’re working on**, **what you asked for** and **where we are now**. You can come back hours later and pick up the thread.
+> **A · Asynchronous**. Each message or document explains the **context**, **what you asked for**, **what’s done** and **everything still outstanding**. You can therefore pick up the thread hours later from that text alone.
 >
 > **I · Interactive**. Each question or choice has a **short, stable label**. You can reply “A — shorten the recap” and I’ll know which passage to revise.
 >
-> Two items are still open.
+> **R · Connected**. **Linking words** make the relationship between ideas explicit. For example, “therefore” in paragraph A shows why a self-contained text lets you pick up the thread.
 >
-> - **P3**. Decide whether to publish a **minor release or a patch**.
-> - **P7**. Ask a friend to **review the post**.
+> To try two options together, ask me to “rewrite this update in beautiful prose using only **Readable (L)** and **Connected (R)**.”
 
 ## Installation
 
